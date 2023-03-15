@@ -1,7 +1,7 @@
 Z-SOAR features
 ==============
 
-Z-SOAR is currently still in early development. The following features are planned for the final release:
+Z-SOAR is currently still in early development. The following features are **_planned_** for the final release:
 
 - Get detections from various sources (called 'integrations') and
   forward them to Znuny/OTRS
@@ -30,5 +30,5 @@ Available Integrations
 
 As stated, Z-SOAR is currently in heavy development, so more integrations and or features are developed.
 
-Integration missing? Make a feature request and/or contribute    
+Integration missing? Make a feature request and/or [contribute](https://z-soar.readthedocs.io/en/latest/contributing.html).    
 
