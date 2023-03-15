@@ -14,3 +14,21 @@ Z-SOAR is currently still in early development. The following features are plann
 
 - Z-SOAR is designed and build to be easily extensible. It is possible to
   add new integrations or playbooks to Z-SOAR with minimal effort.
+
+Available Integrations
+==============
+
+- Elastic SIEM
+    - Enables fetching new detection alerts from Elastic SIEM
+    
+- IBM QRadar SIEM
+    - Enables fetching new Offenses from a QRadar appliance.
+    - Allows context enriching for an Offense
+
+- VirusTotal Threat Intelligence
+    - Allows context enrichment from VirusTotal via its official API.
+
+As stated, Z-SOAR is currently in heavy development, so more integrations and or features are developed.
+
+Integration missing? Make a feature request and/or contribute    
+
