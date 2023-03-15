@@ -1,3 +1,5 @@
+**!! Be aware that this Wiki is an _incomplete_ mirror of the official documentation. To access the full documentation click [here](https://z-soar.readthedocs.io/en/latest/). !!**
+
 Z-SOAR features
 ==============
 
